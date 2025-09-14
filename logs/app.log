@@ -1,0 +1,38 @@
+2025-09-14T12:45:16.902-04:00  INFO 4413 --- [sourcr] [restartedMain] com.sourcr.sourcr.SourcrApplication      : Starting SourcrApplication using Java 24.0.2 with PID 4413 (/Users/alikhan/Desktop/sourcr/target/classes started by alikhan in /Users/alikhan/Desktop/sourcr)
+2025-09-14T12:45:16.902-04:00  INFO 4413 --- [sourcr] [restartedMain] com.sourcr.sourcr.SourcrApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-09-14T12:45:16.933-04:00  INFO 4413 --- [sourcr] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-14T12:45:16.933-04:00  INFO 4413 --- [sourcr] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces.
+2025-09-14T12:45:16.959-04:00  INFO 4413 --- [sourcr] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-14T12:45:16.959-04:00  INFO 4413 --- [sourcr] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-14T12:45:16.959-04:00  INFO 4413 --- [sourcr] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-14T12:45:16.962-04:00  INFO 4413 --- [sourcr] [restartedMain] o.a.c.c.C.[Tomcat-28].[localhost].[/]    : Initializing Spring embedded WebApplicationContext
+2025-09-14T12:45:16.962-04:00  INFO 4413 --- [sourcr] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 59 ms
+2025-09-14T12:45:16.972-04:00  INFO 4413 --- [sourcr] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-73 - Starting...
+2025-09-14T12:45:16.973-04:00  INFO 4413 --- [sourcr] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-73 - Added connection conn468: url=jdbc:h2:mem:163a1f29-eca6-4861-9de3-5447e6cf1d34 user=SA
+2025-09-14T12:45:16.973-04:00  INFO 4413 --- [sourcr] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-73 - Start completed.
+2025-09-14T12:45:16.973-04:00  INFO 4413 --- [sourcr] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-14T12:45:16.974-04:00  INFO 4413 --- [sourcr] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-14T12:45:16.975-04:00  INFO 4413 --- [sourcr] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-14T12:45:16.975-04:00  INFO 4413 --- [sourcr] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-73)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-14T12:45:16.978-04:00  INFO 4413 --- [sourcr] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-14T12:45:16.978-04:00  INFO 4413 --- [sourcr] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-14T12:45:16.984-04:00  WARN 4413 --- [sourcr] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-14T12:45:17.015-04:00  INFO 4413 --- [sourcr] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:163a1f29-eca6-4861-9de3-5447e6cf1d34'
+2025-09-14T12:45:17.020-04:00  INFO 4413 --- [sourcr] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-14T12:45:17.023-04:00  INFO 4413 --- [sourcr] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-14T12:45:17.024-04:00  INFO 4413 --- [sourcr] [restartedMain] com.sourcr.sourcr.SourcrApplication      : Started SourcrApplication in 0.137 seconds (process running for 1187.153)
+2025-09-14T12:45:17.024-04:00  INFO 4413 --- [sourcr] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-09-14T12:45:24.480-04:00  INFO 4413 --- [sourcr] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-09-14T12:45:24.481-04:00  INFO 4413 --- [sourcr] [Thread-264] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-14T12:45:24.481-04:00  INFO 4413 --- [sourcr] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-14T12:45:24.482-04:00  INFO 4413 --- [sourcr] [Thread-264] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-14T12:45:24.482-04:00  WARN 4413 --- [sourcr] [Thread-264] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-232]
+2025-09-14T12:45:24.482-04:00  INFO 4413 --- [sourcr] [Thread-264] com.zaxxer.hikari.HikariDataSource       : HikariPool-73 - Shutdown initiated...
+2025-09-14T12:45:24.482-04:00  INFO 4413 --- [sourcr] [Thread-264] com.zaxxer.hikari.HikariDataSource       : HikariPool-73 - Shutdown completed.
